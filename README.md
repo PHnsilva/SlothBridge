@@ -175,4 +175,6 @@ Para atualizar o contrato salvo: `python scripts/export_openapi.py`.
 ## Contribuição e licença
 
 Veja [CONTRIBUTING.md](CONTRIBUTING.md) para o fluxo de issues, branches,
-validação e pull requests. Código sob [licença MIT](LICENSE).
+validação e pull requests.
+
+Os Materiais abrangidos seguem a [LPC/PSVL 1.0](LICENSE). Permissões válidas anteriores, inclusive sob MIT, continuam sob os termos originais; os direitos próprios do GitHub para repositórios públicos também se aplicam (seção 5 do LICENSE).
