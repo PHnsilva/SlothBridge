@@ -177,6 +177,6 @@ Para atualizar o contrato salvo: `python scripts/export_openapi.py`.
 Veja [CONTRIBUTING.md](CONTRIBUTING.md) para o fluxo de issues, branches,
 validação e pull requests.
 
-Os Materiais abrangidos seguem a [LPC/PSVL 1.0](LICENSE). Permissões válidas anteriores, inclusive sob MIT, continuam sob os termos originais; os direitos próprios do GitHub para repositórios públicos também se aplicam (seção 5 do LICENSE).
+Os Materiais abrangidos seguem a [LPC/PSVL 1.0](LICENSE). Para solicitar autorização, envie uma breve descrição do uso pretendido para [PHnsilva1@gmail.com](mailto:PHnsilva1@gmail.com) e aguarde autorização expressa por escrito. Permissões válidas anteriores, inclusive sob MIT, continuam sob os termos originais; os direitos próprios do GitHub para repositórios públicos também se aplicam (seção 5 do LICENSE).
 
 As permissões MIT para cópias e versões validamente distribuídas enquanto vigorava estão registradas em [LICENSE-MIT-LEGACY](LICENSE-MIT-LEGACY); esse arquivo histórico não licencia novas versões.
